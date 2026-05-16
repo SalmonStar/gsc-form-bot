@@ -1,0 +1,12 @@
+# 個人帳號設定（不上傳）
+emails.json
+ 
+# 執行紀錄
+log.txt
+debug_*/
+ 
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
